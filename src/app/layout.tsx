@@ -1,6 +1,7 @@
 import { ThemeProvider, CssBaseline } from "@mui/material";
 import "./globals.css";
 import { theme } from "../theme";
+import Navbar from "../components/layout/Nav";
 
 
 export default function RootLayout({
@@ -13,6 +14,7 @@ export default function RootLayout({
       <body
         className={``}
       >
+        <Navbar />
 
         <ThemeProvider theme={theme}>
           <CssBaseline /> 

@@ -8,4 +8,5 @@ export const color = {
   textSecondary: '#6f6f6f',
   borderLight: '#e0e0e0',
   shadow: 'rgba(0, 0, 0, 0.08)',
+  white: "#fff"
 }
